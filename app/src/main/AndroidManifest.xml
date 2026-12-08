@@ -1,0 +1,37 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- A câmera é opcional: o app continua instalável em aparelhos sem câmera -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:label="CEUB Recupera"
+        android:icon="@drawable/ic_recupera"
+        android:theme="@style/Theme.CEUBRecupera">
+
+        <!-- Permite que o app de câmera grave a foto em um arquivo privado do próprio app -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/caminhos_arquivos" />
+        </provider>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".CadastroActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ListagemActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DetalheActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ScannerActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".PontosActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- fundo roxo arredondado -->
+    <path
+        android:fillColor="#4B0054"
+        android:pathData="M10,0h28a10,10 0,0 1,10 10v28a10,10 0,0 1,-10 10h-28a10,10 0,0 1,-10 -10v-28a10,10 0,0 1,10 -10z" />
+    <!-- lupa: aro -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M21,21m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <!-- lupa: cabo -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E6007E"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M28,28L39,39" />
+    <!-- ponto central -->
+    <path
+        android:fillColor="#E6007E"
+        android:pathData="M21,21m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
